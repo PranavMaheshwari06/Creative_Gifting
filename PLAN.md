@@ -24,8 +24,10 @@ using it.
       6. Floating WhatsApp button
 - [x] `app.js` reads `content/settings.json` and `content/products.json` and shows only products
       where `show` is `true`
-- [ ] Resize photos to about 1200px wide before adding them, so the page loads fast
-- [ ] Page title, description and share image, so links look good on WhatsApp
+- [x] 3D gift box and flowers, photos sorted by occasion, and a personal plan sent by WhatsApp
+- [x] Resize photos before adding them, so the page loads fast
+- [x] Page title, description and share image, so links look good on WhatsApp
+- [x] First version online on GitHub Pages, to show Mom
 - [ ] Put the site on Cloudflare Pages (connect the GitHub repo, no build command), then add the domain
 - [ ] Check it on a real phone
 

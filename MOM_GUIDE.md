@@ -17,8 +17,9 @@ After you tap **Save**, the website changes in about one minute.
 3. **Name:** for example "Shagun Tray – Red & Gold".
 4. **Price:** just the number, for example `450`. Tick "Starting from" if the price can change.
 5. **Description:** one or two lines. You can use the microphone on your keyboard to speak it.
-6. Make sure **Show on website** is on.
-7. Tap **Save**.
+6. **Occasion:** Bride, Groom, Shagun, Baby or Festive.
+7. Make sure **Show on website** is on.
+8. Tap **Save**.
 
 ## Change a price or a photo
 **Products** → tap the product → change it → **Save**.

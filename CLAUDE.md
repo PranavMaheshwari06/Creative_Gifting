@@ -5,10 +5,13 @@ Read README.md and PLAN.md before doing any work.
 
 ## Keep it simple (most important rule)
 - Plain HTML, CSS and vanilla JS only. No frameworks, no npm, no build step, no database, no server code.
+  The one library is Three.js, already bundled in `vendor/three.min.js`, used only by `scene.js` for the 3D flowers.
+  The page must keep working without it.
 - Content comes from `content/settings.json` and `content/products.json`. Mom edits these through
   Pages CMS (`.pages.yml`), so keep their field names stable. If you rename a field, update `.pages.yml` too.
 - Hosting is Cloudflare Pages (static files, no build command).
-- Contact is WhatsApp (`https://wa.me/91<number>?text=...`) and `tel:` links. There's no form.
+- Contact is WhatsApp (`https://wa.me/91<number>?text=...`) and `tel:` links. The personal plan only
+  writes a WhatsApp message; nothing is saved.
 - Before adding anything not in PLAN.md, ask. The answer is usually "not yet".
 
 ## Rules
@@ -27,4 +30,4 @@ Animations stay light (fade-up on scroll, hover lift, slow hero zoom) and use on
 all switched off under `prefers-reduced-motion`.
 
 ## Test locally
-`python3 -m http.server` in the repo folder, then open http://localhost:8000.
+`node check.mjs` checks the content files. `python3 -m http.server` in the repo folder, then open http://localhost:8000.
