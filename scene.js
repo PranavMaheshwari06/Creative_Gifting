@@ -113,6 +113,7 @@ function ribbon(points, width) {
 /* ---------- the stage ---------- */
 export function createStage(canvas, { still, photos, places, onReady }) {
   const renderer = new T.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+  renderer.debug.checkShaderErrors = false; // asking for error logs makes slow phones wait; set to true when changing materials
   renderer.toneMapping = T.NeutralToneMapping;
   renderer.toneMappingExposure = 1;
   renderer.shadowMap.enabled = true;
@@ -453,7 +454,7 @@ export function createStage(canvas, { still, photos, places, onReady }) {
   const A3 = new T.Vector3(), B3 = new T.Vector3();
   const TILT = { hero: 0.24, plan: 0.34 }, FOOT = { hero: 0.86, plan: -0.26 }; // looked at from above; how far the opening sits below the middle
   const anchor = (s, out) => out.set(s.x / PX, (vh / 2 - (s.y - scrollY)) / PX - (FOOT[s.name] || 0) * s.s, 0);
-  let open = still ? 1 : 0, time = 0, last = 0, raf = 0, quality = 0, slow = 0, frames = 0, awakeUntil = 0, ready = false;
+  let open = still ? 1 : 0, time = 0, last = 0, raf = 0, quality = 0, slow = 0, frames = 0, awakeUntil = 0, compiled = false, ready = false;
 
   function frame(now) {
     raf = 0;
@@ -547,7 +548,7 @@ export function createStage(canvas, { still, photos, places, onReady }) {
   }
   function wake() {
     awakeUntil = performance.now() + 600;
-    if (raf) return;
+    if (raf || !compiled) return;
     last = performance.now();
     raf = requestAnimationFrame(frame);
   }
@@ -564,6 +565,10 @@ export function createStage(canvas, { still, photos, places, onReady }) {
   canvas.addEventListener('webglcontextlost', () => { canvas.hidden = true; });
   new ResizeObserver(resize).observe(document.body);
   addEventListener('resize', resize);
+
+  /* the graphics chip prepares the paints in the background, so a slow phone can scroll and tap while it waits */
+  const begin = () => { compiled = true; wake(); };
+  renderer.compileAsync(scene, camera).then(begin, begin);
 
   return {
     occasion(name) { occasion = LAYOUTS[name] ? name : 'bride'; const s = stop('events'); if (s.to) { build(s); wake(); } },
