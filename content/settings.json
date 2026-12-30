@@ -1,17 +1,22 @@
 {
   "name": "Creative Gifting",
-  "tagline": "Handmade gift packing for every celebration",
-  "announcement": "Handmade with love · Order on WhatsApp",
-  "hero_title": "Gifts that look as special as they feel",
-  "hero_subtitle": "Wedding, shagun, festive and baby gift packing, made by hand at home.",
+  "tagline": "Customised gift packing for every celebration",
+  "hero_title": "Because gifts speak from the heart",
+  "hero_subtitle": "Customised gift packing for weddings, shagun, baby showers and festivals. Packed by hand in Indirapuram, Ghaziabad.",
   "cta_text": "Order on WhatsApp",
-  "banner": "",
-  "logo": "",
-  "about": "[PLACEHOLDER: 3-4 lines about Mom and how the business started]",
+  "about": "",
   "about_photo": "",
-  "phone": "[PLACEHOLDER: 10-digit phone]",
-  "whatsapp": "[PLACEHOLDER: 10-digit WhatsApp number]",
-  "instagram": "",
-  "area": "[PLACEHOLDER: city / area we serve]",
-  "hours": "[PLACEHOLDER: e.g. Mon-Sat, 10am-7pm]"
+  "phone": "9717240444",
+  "whatsapp": "9717240444",
+  "email": "",
+  "instagram": "https://www.instagram.com/creative.gifting.ghaziabad/",
+  "area": "Amrapali Greens, Indirapuram, Ghaziabad",
+  "hours": "",
+  "occasions": [
+    { "name": "Bride", "thumb": "images/tab-bride.webp", "line": "Sarees, suits and trousseau, ready for the big day." },
+    { "name": "Groom", "thumb": "images/tab-groom.webp", "line": "Suits, shirts and shoes, framed with flowers." },
+    { "name": "Shagun", "thumb": "images/tab-shagun.webp", "line": "Trays and baskets for sagai, roka and shagun." },
+    { "name": "Baby", "thumb": "images/tab-baby.webp", "line": "Baby shower and newborn gifts." },
+    { "name": "Festive", "thumb": "images/tab-festive.webp", "line": "Ideas for Diwali, office and return gifts. We make them to your taste." }
+  ]
 }

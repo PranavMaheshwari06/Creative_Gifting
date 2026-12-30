@@ -1,58 +1,215 @@
 {
   "products": [
     {
-      "name": "Sample product 1",
-      "photo": "",
+      "name": "Mandap Saree Box",
+      "photo": "images/mandap-saree-box.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
-      "category": "Wedding",
+      "description": "A saree in a box that opens like a little mandap, with pearl latkans and red roses.",
+      "category": "Bride",
       "show": true
     },
     {
-      "name": "Sample product 2",
-      "photo": "",
+      "name": "Maroon Silk Saree",
+      "photo": "images/maroon-silk-saree.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
+      "description": "Silk saree on a wooden stand with a golden net bow and rani pink roses.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Ivory Trousseau Tray",
+      "photo": "images/ivory-lehenga-tray.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Ivory outfit with matching purse and bangles, pearls and yellow roses.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Pink Peacock Saree",
+      "photo": "images/pink-peacock-saree.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Pleated to show the peacock work, with a pearl string and three flower bunches.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Saree and Bangles Stand",
+      "photo": "images/saree-bangles-stand.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Two sarees and a set of bangles on one folding wooden stand.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Bride Trolley Bags",
+      "photo": "images/bride-trolley-bags.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Trousseau trolleys decorated with a bride in net, pearls and a ribbon bow.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Embroidered Red Suit",
+      "photo": "images/embroidered-suit-stand.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Red embroidered suit on a stand with pearls and peonies.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Teal Silk Saree",
+      "photo": "images/teal-silk-saree.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Silk saree with its blouse piece, finished with peach roses and a golden bow.",
+      "category": "Bride",
+      "show": true
+    },
+    {
+      "name": "Groom's Suit",
+      "photo": "images/groom-suit-frame.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Suit and shirt in a wooden frame with cream net, pearls and pink roses.",
+      "category": "Groom",
+      "show": true
+    },
+    {
+      "name": "Groom's Shoes",
+      "photo": "images/groom-shoes-frame.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Embroidered slip-ons in a floral frame with pearls and golden leaves.",
+      "category": "Groom",
+      "show": true
+    },
+    {
+      "name": "Shirt Gift Box",
+      "photo": "images/shirt-box.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "T-shirt in a jute and lace box with a satin ribbon and white roses.",
+      "category": "Groom",
+      "show": true
+    },
+    {
+      "name": "Ring Ceremony Thali",
+      "photo": "images/ring-ceremony-thali.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Silver mirror thali with pink and white roses.",
       "category": "Shagun",
       "show": true
     },
     {
-      "name": "Sample product 3",
-      "photo": "",
+      "name": "Couple Purse",
+      "photo": "images/couple-purse.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
-      "category": "Festive",
+      "description": "Handbag dressed in golden net, pearls, a ribbon bow and a couple cut-out.",
+      "category": "Shagun",
       "show": true
     },
     {
-      "name": "Sample product 4",
-      "photo": "",
+      "name": "Potli and Clutch Tray",
+      "photo": "images/potli-clutch-tray.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
+      "description": "Embroidered potli and clutch in a golden tray.",
+      "category": "Shagun",
+      "show": true
+    },
+    {
+      "name": "Bangle Basket",
+      "photo": "images/bangle-basket.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Bangles in a dotted basket with a net bow and one big rose.",
+      "category": "Shagun",
+      "show": true
+    },
+    {
+      "name": "Silver Shagun Frame",
+      "photo": "images/silver-shagun.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Silver notes set in a frame with pearls, golden roses and flowers.",
+      "category": "Shagun",
+      "show": true,
+      "video": "images/silver-shagun.mp4"
+    },
+    {
+      "name": "Pink Suit Frame",
+      "photo": "images/pink-suit-frame.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Suit and dupatta in a printed frame with a net bow and purple roses.",
+      "category": "Shagun",
+      "show": true
+    },
+    {
+      "name": "Baby Basket",
+      "photo": "images/baby-basket.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Baby clothes and a soft toy in a cane basket with flowers and ribbons.",
       "category": "Baby",
       "show": true
     },
     {
-      "name": "Sample product 5",
-      "photo": "",
+      "name": "Little Princess Stand",
+      "photo": "images/little-princess-stand.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
-      "category": "Return gifts",
+      "description": "Outfits, baby care and a big puppy on a two-level wooden stand.",
+      "category": "Baby",
       "show": true
     },
     {
-      "name": "Sample product 6",
-      "photo": "",
+      "name": "Baby Frock Tray",
+      "photo": "images/baby-frock-tray.webp",
       "price": null,
       "starting_from": false,
-      "description": "Sample – replace with a real photo, name and price.",
-      "category": "Wedding",
+      "description": "Ruffle frock, shoes and a soft toy under a balloon arch.",
+      "category": "Baby",
       "show": true
+    },
+    {
+      "name": "Diwali Tray",
+      "photo": "images/idea-diwali-tray.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Dry fruits, sweets and diyas in a wooden tray with marigolds.",
+      "category": "Festive",
+      "show": true,
+      "idea": true
+    },
+    {
+      "name": "Office Gifts",
+      "photo": "images/idea-office-gifts.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Neat boxes in your company's colours, with a tag for each name.",
+      "category": "Festive",
+      "show": true,
+      "idea": true
+    },
+    {
+      "name": "Return Gift Potlis",
+      "photo": "images/idea-return-gifts.webp",
+      "price": null,
+      "starting_from": false,
+      "description": "Small silk potlis for your guests, in any colour.",
+      "category": "Festive",
+      "show": true,
+      "idea": true
     }
   ]
 }
